@@ -1,0 +1,51 @@
+# Archivos específicos de la Red Neuronal
+ui_dataset/
+runs/
+*.pt
+*.weights
+best.pt
+test_image.jpg
+test_synthetic.jpg
+uploads/
+
+# Entornos virtuales de Python
+venv/
+venv_ia/
+env/
+ENV/
+.venv/
+.env
+
+# Cache de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Dataset y modelos entrenados
+yolov8*.pt
+*.onnx
+*.engine
+
+# Resultados de entrenamiento
+results/
+wandb/
+
+# Archivos de configuración local
+.env.local
+config.local.yaml
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Archivos temporales
+*.tmp
+*.temp
+
+# Node modules
+node_modules/ 
